@@ -48,6 +48,16 @@
       "dependsOn": ["^build"],
       "env": ["DB_URI", "REDIS_URI", "PORT"],
       "persistent": true
+    },
+    "@monkeytype/nova-site#build": {
+      "dependsOn": ["^build"],
+      "env": ["SITE_URL"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "@monkeytype/nova-site#dev": {
+      "dependsOn": ["^build"],
+      "env": ["SITE_URL"],
+      "persistent": true
     }
   }
 }

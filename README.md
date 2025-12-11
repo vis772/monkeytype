@@ -46,6 +46,15 @@ On the [Monkeytype Discord server](https://www.discord.gg/monkeytype), we added 
 
 If you encounter a bug or have a feature request, [send us an email](mailto:contact@monkeytype.com), [create an issue](https://github.com/monkeytypegame/monkeytype/issues), [create a discussion thread](https://github.com/monkeytypegame/monkeytype/discussions), or [join the Discord server](https://www.discord.gg/monkeytype).
 
+# Monorepo Structure
+
+This repository contains multiple workspaces:
+
+- **frontend**: The main Monkeytype typing test application (Vite + TypeScript)
+- **backend**: Express API server with MongoDB and Redis
+- **nova-site**: Next.js 14 marketing website (see [nova-site/README.md](./nova-site/README.md))
+- **packages**: Shared libraries including contracts, schemas, and utilities
+
 # Want to Contribute?
 
 Refer to [CONTRIBUTING.md](./docs/CONTRIBUTING.md).
